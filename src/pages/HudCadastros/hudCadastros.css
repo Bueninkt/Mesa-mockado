@@ -1,0 +1,203 @@
+.container {
+  margin-inline: auto;
+  padding-inline: 20px;
+  
+  /* alinha com a navbar do site */
+}
+
+.hudcadastros-bg {
+  position: fixed;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  opacity: .2;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hud {
+  background: var(--green-dark);
+  padding-bottom: 35px;
+}
+
+.hud .container {
+  margin-top: 12px;
+}
+
+.hud__cards {
+  list-style: none;
+  margin-top: 1px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+}
+
+
+.card {
+  background: var(--beige-2);
+  border-radius: 17px;
+  box-shadow:
+    0 7px 0 rgba(0, 0, 0, .17),
+    0 26px 46px rgba(0, 0, 0, .28);
+  padding: 46px 50px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card__brand {
+  margin: 0;
+  font-family: 'Alex Brush', cursive;
+  font-size: 116px;
+  font-weight: 300;
+  line-height: .88;
+  letter-spacing: .6px;
+  color: #222;
+}
+
+.card__subtitle {
+  margin: 18px 0 0;
+  font-family: Poppins, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a1a1a;
+  letter-spacing: .2px;
+}
+
+
+.card__icon {
+  width: 220px;
+  height: auto;
+  margin-top: 34px;
+  margin-bottom: auto;
+  display: block;
+  filter: drop-shadow(0 1px 0 rgba(0, 0, 0, .06));
+}
+
+.btn--go {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 272px;
+  height: 56px;
+  background: var(--green-dark);
+  color: var(--white);
+  border-radius: 99px;
+  font: 700 18px/1 Poppins, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  box-shadow:
+  0 3px 0 rgba(0, 0, 0, .20),
+  inset 0 -2px 0 rgba(0, 0, 0, .12);
+  margin-top: 42px;
+  text-decoration: none;
+  transition: transform .08s ease, filter .12s ease;
+}
+
+.btn--go:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.02);
+}
+
+.btn--go:active {
+  transform: translateY(0);
+  filter: brightness(.98);
+}
+
+
+@media (max-width: 1280px) {
+  .hud__cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card {
+    min-height: 540px;
+    padding: 42px 32px 26px;
+  }
+
+  .card__brand {
+    font-size: 108px;
+  }
+
+  .card__icon {
+    width: 208px;
+    margin-top: 30px;
+  }
+
+  .btn--go {
+    width: 262px;
+    height: 54px;
+    margin-top: 38px;
+  }
+}
+
+@media (max-width: 820px) {
+  .hud__brandmark {
+    width: 76px;
+  }
+
+  .hud__title {
+    font-size: 38px;
+  }
+
+  .hud__cards {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .card {
+    min-height: 520px; 
+  }
+
+  .card__brand {
+    font-size: 96px;
+  }
+
+  .card__icon {
+    width: 196px;
+  }
+
+  .btn--go {
+    width: 248px;
+    height: 52px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hud__headerGrid {
+    padding-block: 22px;
+  }
+
+  .hud__brandmark {
+    width: 68px;
+  }
+
+  .hud__title {
+    font-size: 32px;
+  }
+
+  .card {
+    padding: 38px 26px 24px;
+  }
+
+  .card__brand {
+    font-size: 88px;
+  }
+
+  .card__subtitle {
+    font-size: 20px;
+    margin-top: 16px;
+  }
+
+  .card__icon {
+    width: 180px;
+    margin-top: 26px;
+  }
+
+  .btn--go {
+    width: 232px;
+    height: 50px;
+    margin-top: 32px;
+  }
+}
+

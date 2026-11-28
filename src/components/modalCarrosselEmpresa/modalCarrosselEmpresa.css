@@ -1,0 +1,342 @@
+
+.modal-overlay-empresa {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(3px); /* Desfoque suave no fundo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999 !important;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+
+.modal-content {
+    background-color: var(--beige);
+    padding: 0;
+    border-radius: 15px;
+    width: 95%;
+    max-width: 800px; 
+    max-height: 90vh; 
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    animation: slideUp 0.3s ease-in-out;
+    overflow: hidden; 
+    transition: max-width 0.4s ease, width 0.4s ease;
+}
+
+.btn-close-modal {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    font-size: 2rem;
+    line-height: 1;
+    color: var(--text-secondary);
+    cursor: pointer;
+    z-index: 10;
+    transition: color 0.2s;
+}
+
+.btn-close-modal:hover {
+    color: #e93f3f;
+}
+
+.modal-header-empresa {
+    background-color: var(--green-light, #aacc33);
+    padding: 2.5rem 1rem 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    flex-shrink: 0; 
+}
+
+.modal-empresa-foto {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.modal-empresa-nome {
+    font-size: 1.6rem;
+    color: #1a1a1a;
+    margin: 0;
+    font-weight: 700;
+    text-align: center;
+}
+
+.modal-scroll-area {
+    padding: 2rem;
+    overflow-y: auto; 
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    flex-grow: 1; 
+}
+
+
+.modal-scroll-area::-webkit-scrollbar {
+    width: 8px;
+}
+
+.modal-scroll-area::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.05);
+}
+
+.modal-scroll-area::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+}
+
+.modal-scroll-area::-webkit-scrollbar-thumb:hover {
+    background-color: #bbb;
+}
+
+
+.modal-section {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.modal-section-header-wrapper {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    border-bottom: 2px solid var(--green-light, #aacc33);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+
+.modal-section-title {
+    font-size: 1rem;
+    color: var(--green-dark, #2e4a22);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0; 
+}
+
+
+.btn-favorito {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    transition: transform 0.2s ease;
+    outline: none;
+}
+
+.btn-favorito:hover {
+    transform: scale(1.1); 
+}
+
+.btn-favorito img, .btn-favorito svg {
+    width: 24px; 
+    height: 24px;
+    object-fit: contain;
+    transition: all 0.3s ease;
+}
+
+
+.modal-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 1.5rem;
+}
+
+.modal-info-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.modal-label {
+    font-size: 0.7rem;
+    color: #888;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.modal-value {
+    font-size: 1rem;
+    color: var(--text-main);
+    font-weight: 500;
+    word-break: break-word;
+}
+
+
+.modal-alimentos-list {
+    display: flex;
+    flex-direction: column; 
+    gap: 1rem;
+    margin-bottom: 1.5rem; 
+}
+
+.modal-alimentos-list > * {
+    width: 100%; 
+}
+
+
+.modal-empty-msg {
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    padding: 2rem;
+    background-color: rgba(255,255,255,0.5);
+    border-radius: 8px;
+}
+
+
+.modal-section .paginacao-container {
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { transform: translateY(40px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes heart-burst {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.4); }
+    100% { transform: scale(1); }
+}
+
+
+.split-view-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; 
+}
+
+
+.left-panel-empresa {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    min-width: 350px; 
+    position: relative;
+    transition: width 0.3s ease;
+    background-color: var(--beige, #fcf8e8);
+}
+
+.right-panel-alimento {
+    width: 0; 
+    opacity: 0;
+    background-color: #fff; 
+    border-left: 1px solid #e0e0e0;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); 
+}
+
+.right-panel-alimento.open {
+    width: 500px;
+    opacity: 1;
+}
+
+.modal-content.expanded {
+    max-width: 95vw !important; 
+    width: 1200px !important;   
+}
+
+
+.modal-alimento-wrapper-inline {
+    height: 100%;
+    width: 100%;
+    overflow-y: auto; 
+}
+
+
+.container-inline {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    width: 100% !important;
+    min-height: 100%;
+    padding: 1.5rem; 
+}
+
+
+.btn-favorito.active svg {
+    animation: heart-burst 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+
+@media (max-width: 900px) {
+    .split-view-container {
+        flex-direction: column;
+        overflow-y: auto; 
+    }
+
+    .modal-content.expanded {
+        width: 95% !important;
+        height: 95vh !important;
+        overflow-y: auto;
+    }
+
+    .left-panel-empresa {
+        min-width: 100%;
+        flex: none; 
+        height: auto;
+    }
+
+    .right-panel-alimento {
+        width: 100% !important;
+        height: 0;
+        border-left: none;
+        border-top: 1px solid #ccc;
+        transition: height 0.3s ease;
+    }
+
+    .right-panel-alimento.open {
+        height: auto; 
+        min-height: 500px;
+        overflow: visible;
+    }
+    
+    .modal-scroll-area {
+        overflow: visible; 
+    }
+}
+
+@media (max-width: 600px) {
+    .modal-content {
+        width: 100%;
+        height: 100%;
+        max-height: 100%;
+        border-radius: 0;
+    }
+
+    .modal-info-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .modal-empresa-nome {
+        font-size: 1.3rem;
+    }
+}
+
+
+@media (max-width: 1400px) {
+  .filtrar-container{
+    zoom: 0.85;
+  }
+}

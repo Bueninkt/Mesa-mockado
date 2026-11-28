@@ -1,0 +1,209 @@
+
+.co {
+    position: relative;
+    background: var(--green-dark);
+    padding-top: 0px;
+}
+
+.co__bg {
+    position: fixed;
+    inset: 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    opacity: .2;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Painel */
+.co__panel {
+    width: min(560px, 92vw);
+    height: auto;
+    margin: 0 auto;
+    background: var(--beige);
+    border-radius: 14px;
+    box-shadow: 0 2px 0 rgba(0, 0, 0, .22), 0 6px 18px rgba(0, 0, 0, .18);
+    padding: 22px 26px 24px;
+}
+
+.co__brand {
+    margin: 0 0 2px 0;
+    text-align: center;
+    font-family: 'Alex Brush', cursive;
+    font-weight: 400;
+    font-size: 86px;
+    line-height: 1;
+    color: #0d0d0d;
+}
+
+.co__subtitle {
+    margin: 0 0 12px 0;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: #171717;
+}
+
+/* Form */
+.co__form {
+    margin-top: 36px;
+}
+
+
+
+.fieldCo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #F9EAD0;
+    border: 2px solid rgba(27, 66, 39, .65);
+    border-radius: 7px;
+    padding: 7px 12px;
+    height: 44px;
+    margin: 16px 0;
+    
+}
+
+
+.field__error {
+  color: #d32f2f;
+  font-size: 0.75rem;
+  text-align: left;
+  margin-top: 4px;
+  width: 100%;
+  padding-left: 5px;
+}
+
+
+.field__icon {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 auto;
+}
+
+.field__label {
+    font-size: 13px;
+    color: #1B4227;
+    font-weight: 600;
+    margin-right: 6px;
+    white-space: nowrap;
+}
+
+.fieldCo input {
+    border: 0;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+    color: #1a1a1a;
+    width: 100%;
+}
+
+/* Toggle senha */
+.field--pwd {
+    padding-right: 42px;
+}
+
+.field__toggle {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0;
+}
+
+.field__toggle img {
+    width: 20px;
+    height: 20px;
+    opacity: .9;
+}
+
+.field__toggle:hover img {
+    opacity: 1;
+}
+
+.fieldCo input[type="password"]::-ms-reveal,
+.fieldCo input[type="password"]::-ms-clear{
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+
+/* Botão submit */
+.btn--submitCo {
+    display: flex;
+    font-family: 'Poppins';
+    justify-content: center;
+    text-align: center;
+    border-radius: 999px;
+    margin: 40px auto 0;
+    min-width: 160px;
+    font-size: 15px;
+    font-weight: 600;   
+    padding: 11px 16px;
+    background: var(--green-dark);
+    color: #fff;
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+   border: 0;
+   cursor: pointer;
+}
+
+.btn--submitCo:hover {
+    filter: brightness(1.06);
+    transform: translateY(-1px);
+}
+/* Status */
+.co__status {
+    min-height: 20px;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.co__status--success {
+    color: #0b7c3e;
+}
+
+.co__status--error {
+    color: #9b1c1c;
+}
+
+/* Responsivo */
+@media (max-width: 560px) {
+    .co__panel {
+        padding: 20px;
+    }
+}
+
+
+.co__error-message {
+  font-family: 'Poppins';
+    color: #e74c3c;
+    /* Vermelho para erros */
+    font-size: 0.8rem;
+    /* Ajusta a posição da mensagem de erro */
+    position: absolute;
+    top: 41px;
+    left: 2px;
+    white-space: nowrap;
+}
+
+/* Adiciona um espaçamento extra no 'label' quando há um erro para não haver sobreposição */
+.fieldCo:has(.cp__error-message) {
+  margin-bottom: 24px;
+}
+
+
+input[aria-invalid="true"] {
+  border-color: #e74c3c !important; /* Borda vermelha para inputs inválidos */
+  
+}

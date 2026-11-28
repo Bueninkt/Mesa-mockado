@@ -1,0 +1,115 @@
+
+.carrossel-empresa-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.empresas-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 65px;
+    padding: 10px 0;
+    max-width: 1255px;
+    margin: 0 auto;
+    scrollbar-width: none;
+}
+
+.empresas-container::-webkit-scrollbar {
+    display: none;
+}
+
+
+.empresa-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    width: 100px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+   
+}
+
+.empresa-item:hover {
+    transform: scale(1.05);
+}
+
+.empresa-logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.empresa-nome {
+    font-family: 'Poppins', sans-serif;
+    color: var(--white, #ffffff);
+    font-size: 1.0rem;
+    font-weight: 300;
+    text-align: center;
+    white-space: nowrap;
+}
+
+
+.carrossel-arrow {
+    position: absolute;
+    z-index: 10;
+    top: 60px;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.carrossel-arrow img {
+    width: 30px;
+    height: 30px;
+    opacity: 0.8;
+}
+
+/* MELHORIA: Efeito de hover mais perceptível */
+.carrossel-arrow:hover {
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carrossel-arrow:hover img {
+    opacity: 1;
+}
+
+.arrow-left {
+    left: 0px;
+    /* Fica no espaço do padding do wrapper */
+}
+
+.arrow-right {
+    right: 0px;
+    /* Fica no espaço do padding do wrapper */
+}
+
+
+/* --- Mensagens de Feedback (Loading, Erro, Vazio) --- */
+.carrossel-feedback {
+    font-family: 'Poppins', sans-serif;
+    color: var(--white, #ffffff);
+    font-size: 1rem;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    font-style: italic;
+    opacity: 0.7;
+}

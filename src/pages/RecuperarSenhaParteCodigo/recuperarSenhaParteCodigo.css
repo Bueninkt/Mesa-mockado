@@ -1,0 +1,176 @@
+.container-RecuperarSenhaParteCodigo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centraliza o conteúdo verticalmente */
+  align-items: center;    /* Centraliza o conteúdo horizontalmente */
+  width: min(580px, 92vw);
+  height: auto; /* Use min-height para permitir que o conteúdo cresça se necessário */
+  margin: 20px auto; /* Adiciona um pouco de margem vertical */
+  padding: 24px 26px;
+  background: var(--beige);
+  border-radius: 12px;
+  box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+  text-align: center; /* Garante que todo o texto dentro seja centralizado por padrão */
+  box-sizing: border-box;
+}
+
+.imagemFundoRsc {
+  position: fixed;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  opacity: .3;
+  pointer-events: none;
+  z-index: -1;
+  /* Coloca a imagem atrás de todo o conteúdo */
+}
+
+.container-RecuperarSenhaParteCodigo .menu-topo {
+  display: flex;
+  justify-content: space-between;
+}
+
+.container-RecuperarSenhaParteCodigo .mesa {
+  font-family: "Alex Brush", cursive;
+  font-weight: 500;
+  font-size: 90px;
+  /* Fonte responsiva */
+  margin: 0;
+  line-height: 1;
+}
+
+.container-RecuperarSenhaParteCodigo .recuperar {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  margin-top: 0px;
+}
+
+.container-RecuperarSenhaParteCodigo form {
+  width: 100%;
+  max-width: 455px;
+  /* Limita a largura do formulário */
+  display: flex;
+  flex-direction: column;
+}
+
+.container-RecuperarSenhaParteCodigo label {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  height: 48px;
+  margin-top: 18px;
+  margin-bottom: 1px;
+  /* Espaço abaixo do campo de email */
+  padding: 7px;
+  background: var(--beige);
+  border: 2px solid rgba(27, 66, 39, .65);
+  border-radius: 7px;
+  box-sizing: border-box;
+}
+
+.menu-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.container-RecuperarSenhaParteCodigo .infoCodigo {
+  text-align: left;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #000000a8;
+  margin: 10px 0;
+  /* Espaçamento mais consistente */
+}
+
+.container-RecuperarSenhaParteCodigo .reenvio {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #000000a8;
+  margin: 10px 0;
+  text-decoration: none;
+
+}
+
+.container-RecuperarSenhaParteCodigo input {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  outline: none;
+  font-size: 17px;
+  color: #1a1a1a;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.btnRecuperarPC {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 33px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--green-dark);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .06s ease, filter .12s ease, box-shadow .12s ease;
+  margin: 8px auto; 
+}
+
+
+/* =============================================================== */
+/* === ESTILOS PARA MENSAGENS DE ERRO E SUCESSO (ADICIONADO) === */
+/* =============================================================== */
+
+.error-message,
+.success-message {
+  display: flex;
+  padding: 12px 15px;
+  margin-bottom: 7px;
+  border-radius: 8px;
+  height: 55px;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+  width: 100%;
+  box-sizing: border-box;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.error-message {
+  font-family: 'Poppins';
+  color: #a94442;
+  background-color: #f2dede;
+  border-color: #ebccd1;
+}
+
+.success-message {
+  color: #3c763d;
+  background-color: #dff0d8;
+  border-color: #d6e9c6;
+}
+
+/* Animação suave de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =============================================================== */
+/* =============================================================== */
+

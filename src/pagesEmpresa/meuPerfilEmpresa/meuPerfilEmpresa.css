@@ -1,0 +1,380 @@
+
+.perfil-pagina-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 2rem 1rem;
+    gap: 3rem;
+    min-height: 100vh;
+}
+
+
+.perfil-card {
+    background-color: var(--beige);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem 3rem;
+    padding: 2.5rem;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.perfil-foto-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    flex-basis: 200px;
+    flex-grow: 1;
+}
+
+.perfil-imagem {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.editar-foto-label {
+    color: var(--green-dark);
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.editar-foto-label:hover {
+    opacity: 0.7;
+}
+
+.file-input-hidden {
+    display: none;
+}
+
+
+.perfil-dados-container {
+    flex-basis: 500px;
+    flex-grow: 9;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem 2.5rem;
+}
+
+
+.campo-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    min-width: 0;
+}
+
+.campo-label {
+    font-weight: 600;
+    color: var(--green-dark-2);
+    font-size: 0.9rem;
+    text-transform: capitalize;
+}
+
+.campo-valor-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding-right: 0;
+    padding-bottom: 0;
+    border-bottom: 2px solid var(--green-dark-2);
+}
+
+.campo-scroll-container {
+    flex: 1;
+    min-width: 0;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 4px;
+    margin-right: 5px;
+}
+
+.campo-scroll-container::-webkit-scrollbar {
+    height: 6px;
+}
+
+.campo-scroll-container::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+}
+
+.campo-scroll-container::-webkit-scrollbar-thumb {
+    background-color: var(--green-light);
+    border-radius: 10px;
+}
+
+.campo-input,
+.campo-texto {
+    display: inline-block;
+    border: none;
+    background: transparent;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: #333;
+    outline: none;
+}
+
+.campo-texto {
+    display: block;
+    padding: 0.25rem 0;
+}
+
+.campo-input {
+    outline: dashed 1.5px var(--green-light);
+    background-color: #12341f05;
+    padding: 0.25rem 0;
+    min-width: 100%;
+}
+
+.campo-input.input-disabled {
+    outline: none;
+    background-color: transparent;
+    cursor: not-allowed;
+    color: #666;
+}
+
+.campo-input.input-error {
+    border-bottom: 2px solid #D8000C;
+}
+
+
+.perfil-botoes {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn-editar,
+.btn-atualizar {
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px 0px;
+}
+
+.btn-editar {
+    background-color: var(--white);
+    color: var(--green-dark);
+}
+
+.btn-editar:hover {
+    background-color: #f7f7f7;
+}
+
+.btn-atualizar {
+    background-color: var(--green-light);
+    color: var(--green-dark-2);
+    border: 1px solid var(--green-light);
+}
+
+.btn-atualizar:hover {
+    filter: brightness(1.05);
+}
+
+.btn-cancelar {
+    padding: 0.7rem 1.5rem;
+    border: 1px solid #D8000C;
+    background-color: transparent;
+    color: #D8000C;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    margin-right: 10px;
+}
+
+.btn-cancelar:hover {
+    background-color: #D8000C;
+    color: white;
+}
+
+.btn-cancelar:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.campo-erro {
+    color: #D8000C;
+    font-size: 0.8rem;
+    padding-left: 5px;
+    margin-top: 2px;
+    display: block;
+    text-align: left;
+    font-weight: 500;
+}
+
+.campo-erro-foto {
+    color: #D8000C;
+    font-size: 0.85rem;
+    text-align: center;
+    display: block;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+
+.meus-alimentos-wrapper-empresa {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.titulo-secao {
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 30px;
+    font-weight: 700;
+    text-align: center;
+    width: 100%;
+}
+
+
+.alimentos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 43px;
+    width: 100%;
+}
+
+
+.alimentos-grid > * {
+    flex: 0 1 700px;
+    width: 100%;
+}
+
+.loading-msg,
+.sem-alimentos-msg {
+    color: #ccc;
+    text-align: center;
+    font-size: 1.1rem;
+    border: 1px dashed #ccc;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+}
+
+
+.paginacao-footer-perfil-empresa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 56px;
+    flex-shrink: 0;
+}
+
+
+.foto-wrapper-empresa {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 160px; 
+    margin: 0 auto;
+}
+
+.perfil-imagem {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+}
+
+.botoes-foto-wrapper-empresa {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 8px;
+    gap: 5px;
+}
+
+.btn-editar-foto-empresa {
+    background-color: var(--green-light);
+    color: var(--green-dark-2);
+    padding: 0.4rem 0;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px 0px;
+    text-align: center;
+    width: 80px;
+    transition: transform 0.2s;
+    border: none;
+    display: flex;         
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-editar-foto-empresa:hover {
+    transform: scale(1.05);
+    filter: brightness(1.05);
+}
+
+
+.btn-remover-foto-empresa {
+    background-color: #ffffff;
+    color: #d32f2f;
+    border: 1px solid #ffffff; 
+    padding: 0.4rem 0;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    width: 80px;
+    text-align: center;
+    transition: all 0.2s ease;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px 0px;
+}
+
+.btn-remover-foto-empresa:hover {
+    transform: scale(1.05);
+    background-color: #d32f2f;
+    color: #fff;
+}
+
+
+.file-input-hidden {
+    display: none;
+}
+
+
+@media (max-width: 768px) {
+    .perfil-card {
+        align-items: center;
+    }
+
+    .perfil-dados-container {
+        grid-template-columns: 1fr;
+    }
+
+    .alimentos-grid {
+        justify-content: center;
+    }
+
+    .alimentos-grid > * {
+        max-width: 100%;
+    }
+}

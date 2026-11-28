@@ -1,0 +1,121 @@
+
+.card-empresa-container {
+    position: relative; 
+    display: flex;
+    cursor: pointer;
+    gap: 20px; 
+    
+
+    background-color: var(--beige, #fcf8e8); 
+    border-radius: 12px;
+    padding: 15px;
+    height: 159px; 
+    width: 100%; 
+    min-width: 550px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent; 
+}
+
+.card-empresa-container:hover {
+    border-color: var(--green-light, #B9CE5D);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+
+.empresa-imagem-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 130px;
+}
+
+.empresa-imagem-container img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%; 
+    object-fit: cover; 
+}
+
+
+.empresa-info-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    gap: 8px;
+}
+
+.empresa-info-container h3 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--green-dark-2, #12341F);
+    margin: 0;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.detalhes-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.contato-item {
+    font-size: 0.95rem;
+    color: #555;
+    margin: 0;
+    display: flex;
+    gap: 5px;
+}
+
+.contato-item strong {
+    color: var(--green-dark, #2e4a22);
+    font-weight: 600;
+}
+
+.card-delete-button {
+    position: absolute;
+    bottom: 12px;
+    right: 15px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px; 
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.card-delete-button:hover {
+    background-color: rgba(139, 0, 0, 0.1); 
+}
+
+.card-delete-button img {
+    width: 22px;
+    height: 22px;
+}
+
+
+@media (max-width: 480px) {
+    .card-empresa-container {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .empresa-info-container {
+        align-items: center;
+    }
+    
+    .card-delete-button {
+        position: static; 
+        margin-top: 10px;
+        align-self: flex-end;
+    }
+}

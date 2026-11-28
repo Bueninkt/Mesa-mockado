@@ -1,0 +1,124 @@
+
+.card-container {
+    position: relative; 
+    display: flex;
+    cursor: pointer;
+    gap: 15px; 
+    background-color: var(--beige); 
+    border-radius: 12px;
+    padding: 10px 15px;
+    height: 159px;
+    width: 92%; 
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.card-container:hover {
+    border: 1px solid var(--green-light, #B9CE5D); 
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.imagem-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0; 
+    width: 105px;   
+}
+
+.imagem-container img {
+    width: 105px;
+    height: 105px;
+    object-fit: cover; 
+    border-radius: 8px; 
+}
+
+
+.info-container {
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: flex-start;
+    gap: 4px; 
+    overflow: hidden; 
+}
+
+.info-container h3 {
+    font-size: 1.2rem; 
+    font-weight: 700;
+    color: var(--green-dark-2, #12341F); 
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+}
+
+.info-container p {
+    font-size: 0.95rem;
+    color: #555;
+    margin: 0;
+}
+
+.empresa-info {
+    display: flex;
+    align-items: center;
+    gap: 6px; 
+    margin-top: 8px;
+    background-color: rgba(255,255,255,0.5); 
+    padding: 2px 8px 2px 2px;
+    border-radius: 20px;
+}
+
+.empresa-info img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.empresa-info span {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--green-dark, #2E5C39);
+}
+
+.quantidade-container {
+    flex-shrink: 0; 
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--green-dark-2);
+    margin-top: 5px; 
+}
+
+
+
+.card-delete-button {
+    position: absolute;
+    bottom: 10px;  
+    right: 10px;   
+    
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 50%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+    z-index: 10; 
+}
+
+.card-delete-button:hover {
+    background-color: rgba(255, 0, 0, 0.1); 
+}
+
+.card-delete-button img {
+    width: 22px; 
+    height: 22px;
+    display: block;
+}
